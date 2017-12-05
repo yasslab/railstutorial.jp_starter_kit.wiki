@@ -30,29 +30,32 @@
 
 [Git for Windows](https://git-scm.com/download/win) をインストールする
 
-## PowerShellを使うスターターキットをCloneする
+## スターターキットを使う
+
 ※以下の手順は先ほど作ったユーザもしくは英字アカウントで行って下さい。
 
 Windowsボタン右の検索マークを押し「PowerShell」と入力してPowerShellを左クリック、「別のユーザとして実行」をクリックする。
 
 先ほど、入力したログイン情報を使って「OK」をクリックすると、PowerShellの入力画面が表示される
 
-次のコマンドを実行していく
+1. スターターキットを Gitからcloneする
+
+次のコマンドを実行すると必要なキットが用意されます。
 
 ```
 $ git clone https://github.com/yasslab/railstutorial.jp_starter_kit.git
 ```
 
-## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
+2. `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
 
-先ほど`cd`で移動した中に `Vafrantfile`があるので次のコマンドで実行する
+`cd`で移動した中に `Vafrantfile`があるので次のコマンドで実行する
 
 ```
 $ cd /railstutorial.jp_starter_kit
 $ vagrant up
 ```
 
-sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
+3. sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
 
 TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入力する。
 
@@ -61,8 +64,8 @@ TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入
 > ユーザー名: vagrant
 > パスワード: vagrant
 
-## `vagrant ssh` でゲストOSにログインする
+4. `vagrant ssh` でゲストOSにログインする
 ```
 $ vagrant ssh
 ```
-## `ruby --version` や `rails --version` でちゃんと動くか確かめる
+5. `ruby --version` や `rails --version` でちゃんと動くか確かめる
