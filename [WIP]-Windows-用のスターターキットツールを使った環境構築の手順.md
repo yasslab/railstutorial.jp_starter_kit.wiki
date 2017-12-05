@@ -28,9 +28,12 @@
 
 ## Vagrantでスターターキットツールを使えるようにする
 
-### WindowsでGitが使えるようにする
+### 必要なアプリをダウンロードする
 
-[Git for Windows](https://git-scm.com/download/win) をインストールする
+- [Git for Windows](https://git-scm.com/download/win) をインストールする
+
+- sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
+
 
 ### スターターキットを使えるようにする
 
@@ -57,9 +60,7 @@ $ cd /railstutorial.jp_starter_kit
 $ vagrant up
 ```
 
-3. sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
-
-TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入力する。
+3. TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入力する。
 
 > ホスト: 127.0.0.1
 > TCPポート: 2222
