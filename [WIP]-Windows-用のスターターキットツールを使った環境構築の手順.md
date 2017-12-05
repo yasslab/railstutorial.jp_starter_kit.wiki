@@ -26,7 +26,9 @@
 
 ![Windowsアカウント](https://t.gyazo.com/teams/yasslab/e8f88915bf1907829edc1d0891cb2cd5.png)
 
-## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
+## Gitをダウンロードする
+
+[Git for Windows](https://git-scm.com/download/win) をインストールする
 
 ## PowerShellを使うスターターキットをCloneする
 ※以下の手順は先ほど作ったユーザもしくは英字アカウントで行って下さい。
@@ -35,18 +37,23 @@ Windowsボタン右の検索マークを押し「PowerShell」と入力してPow
 
 先ほど、入力したログイン情報を使って「OK」をクリックすると、PowerShellの入力画面が表示される
 
-次のコマンドを1行ぐつ実行していく
+次のコマンドを実行していく
+
 ```
-$ mkdir hello-vagrant
-$ cd hello-vagrant
-$ vagrant init hashicorp/precise32
+$ git clone https://github.com/yasslab/railstutorial.jp_starter_kit.git
+$ cd /railstutorial.jp_starter_kit
+```
+
+## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
+
+先ほど`cd`で移動した中に `Vafrantfile`があるので次のコマンドで実行する
+```
 $ vagrant up
-$ vagrant ssh
 ```
 
 ## sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
 
-## 6. `vagrant ssh` でゲストOSにログインする
+## `vagrant ssh` でゲストOSにログインする
 ```
 $ vagrant ssh
 ```
