@@ -41,20 +41,28 @@ Windowsボタン右の検索マークを押し「PowerShell」と入力してPow
 
 ```
 $ git clone https://github.com/yasslab/railstutorial.jp_starter_kit.git
-$ cd /railstutorial.jp_starter_kit
 ```
 
 ## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
 
 先ほど`cd`で移動した中に `Vafrantfile`があるので次のコマンドで実行する
+
 ```
+$ cd /railstutorial.jp_starter_kit
 $ vagrant up
 ```
 
-## sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
+sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
+
+TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入力する。
+
+> ホスト: 127.0.0.1
+> TCPポート: 2222
+> ユーザー名: vagrant
+> パスワード: vagrant
 
 ## `vagrant ssh` でゲストOSにログインする
 ```
 $ vagrant ssh
 ```
-## 7. `ruby --version` や `rails --version` でちゃんと動くか確かめる
+## `ruby --version` や `rails --version` でちゃんと動くか確かめる
