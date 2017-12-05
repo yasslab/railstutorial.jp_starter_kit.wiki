@@ -26,11 +26,13 @@
 
 ![Windowsアカウント](https://t.gyazo.com/teams/yasslab/e8f88915bf1907829edc1d0891cb2cd5.png)
 
-## Gitをダウンロードする
+## Vagrantでスターターキットツールを使えるようにする
+
+### WindowsでGitが使えるようにする
 
 [Git for Windows](https://git-scm.com/download/win) をインストールする
 
-## スターターキットを使う
+### スターターキットを使えるようにする
 
 ※以下の手順は先ほど作ったユーザもしくは英字アカウントで行って下さい。
 
@@ -68,4 +70,5 @@ TeraTermを起動し、`vagrant ssh`で出てきた設定情報をTeraTermに入
 ```
 $ vagrant ssh
 ```
+
 5. `ruby --version` や `rails --version` でちゃんと動くか確かめる
