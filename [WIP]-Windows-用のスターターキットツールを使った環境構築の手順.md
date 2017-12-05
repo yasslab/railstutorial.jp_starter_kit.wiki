@@ -28,6 +28,12 @@
 ![Windows画面ログイン](https://t.gyazo.com/teams/yasslab/04c4da292531aa1396aa2de9fb4f9fce.png)
 
 ## sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
+## スターターキットをCloneしてくる
+
+```
+$ git clone https://github.com/yasslab/railstutorial.jp_starter_kit.git
+
+```
 ## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
 
 ※以下の手順は先ほど作ったユーザもしくは英字アカウントで行って下さい。
@@ -35,11 +41,12 @@
 スタートボタンを押して右上の方の検索マークを押し「PowerShell」と入力してPowerShellを実行
 
 ```
-$ git clone https://github.com/yasslab/railstutorial.jp_starter_kit.git
 $ cd railstutorial.jp_starter_kit
 $ vagrant up
-$ vagrant ssh
 ```
 
 ## 6. `vagrant ssh` でゲストOSにログインする
+```
+$ vagrant ssh
+```
 ## 7. `ruby --version` や `rails --version` でちゃんと動くか確かめる
