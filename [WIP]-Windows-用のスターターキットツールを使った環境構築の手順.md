@@ -22,10 +22,10 @@
 > パスワード: ror
 > パスワードのヒント: ruby on rails
 
-7.「完了」をクリック。
-8. スタートボタンを押して右上の名前の横からユーザーを切り替える。
-![スクリーンショット 2015-04-02 11.37.50.png](https://qiita-image-store.s3.amazonaws.com/369/2074/f882c6a6-c497-8e87-0935-8781b88c60f9.png)
+7. 「完了」をクリック。
+8.  スタートボタンを押して右上の名前の横からユーザーを切り替える。
 
+![Windows画面ログイン](https://t.gyazo.com/teams/yasslab/04c4da292531aa1396aa2de9fb4f9fce.png)
 
 ## sshクライアント([TeraTerm](http://ttssh2.sourceforge.jp/)など)をインストールする
 
