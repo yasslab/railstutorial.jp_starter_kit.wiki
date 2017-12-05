@@ -22,11 +22,9 @@
 > パスワード: ror
 > パスワードのヒント: ruby on rails
 
-8.  スタートボタンを押して右上の名前の横からユーザーを切り替える。
+8.  Windowsボタンを押して人型のアイコンで先ほど作った、ユーザーを切り替えて下さい。
 
 ![Windowsアカウント](https://t.gyazo.com/teams/yasslab/e8f88915bf1907829edc1d0891cb2cd5.png)
-
-
 
 ## `Vagrantfile` があるディレクトリに移動して、`vagrant up`を実行する
 
